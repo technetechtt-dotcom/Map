@@ -64,7 +64,6 @@ services:
     region: oregon
     branch: main
     autoDeployTrigger: off
-    autoDeploy: false
     buildCommand: NODE_OPTIONS=--max-old-space-size=1536 NPM_CONFIG_PRODUCTION=false npm ci && npx prisma generate && npm run build
     startCommand: npm run start
     healthCheckPath: /api/health/live
@@ -94,7 +93,6 @@ services:
     region: oregon
     branch: main
     autoDeployTrigger: off
-    autoDeploy: false
     # Cap Node heap so starter builders finish next build (prior ops deploys were failing/stuck).
     buildCommand: NODE_OPTIONS=--max-old-space-size=1536 NPM_CONFIG_PRODUCTION=false npm ci && npx prisma generate && npm run build
     startCommand: npm run start
